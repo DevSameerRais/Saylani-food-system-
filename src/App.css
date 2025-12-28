@@ -1,0 +1,8 @@
+/* App-level styles intentionally kept minimal.
+   Layout and theming are handled by Tailwind + src/index.css design tokens. */
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
